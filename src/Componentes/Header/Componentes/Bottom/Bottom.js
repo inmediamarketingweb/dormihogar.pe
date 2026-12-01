@@ -1,190 +1,213 @@
 import { useState, useEffect } from 'react';
+import { v4 as uuidv4 } from "uuid";
 
 import './Bottom.css';
-import '../Center/Center.css';
 
-function Bottom({ isMenuOpen, favoritesCount, onOpenLocationModal }) {
-    const [menuData, setMenuData] = useState(null);
-    const [networks, setNetworks] = useState(null);
+// import Spinner from '../../../Elementos/Spinner/Spinner';
+// import SearchBar from '../SearchBar/SearchBar';
+
+function Bottom(){
+    const [categories, setCategories] = useState(null);
     const [error, setError] = useState(null);
-
-    const [selectedLocation, setSelectedLocation] = useState(() => {
-        const departamento = localStorage.getItem('departamento') || '';
-        const provincia = localStorage.getItem('provincia') || '';
-        const distrito = localStorage.getItem('distrito') || '';
-        return { departamento, provincia, distrito };
-    });
+    const [activeCategory, setActiveCategory] = useState(null);
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
 
     useEffect(() => {
-        const handleStorageChange = () => {
-            setSelectedLocation({
-                departamento: localStorage.getItem('departamento') || '',
-                provincia: localStorage.getItem('provincia') || '',
-                distrito: localStorage.getItem('distrito') || ''
-            });
-        };
-
-        window.addEventListener('storage', handleStorageChange);
-        return () => {
-            window.removeEventListener('storage', handleStorageChange);
-        };
-    }, []);
-
-    useEffect(() => {
-        const fetchData = async () => {
-            try {
-                const menuResponse = await fetch('/assets/json/componentes/header.json');
-                if (!menuResponse.ok) {
-                    throw new Error('Error al cargar los datos del menú');
+        const fetchCategories = async () => {
+            try{
+                const response = await fetch('/assets/json/componentes/header.json');
+                if (!response.ok) {
+                    throw new Error('Failed to fetch categories');
                 }
-                const menuData = await menuResponse.json();
-                setMenuData(menuData);
-
-                const networksResponse = await fetch('/assets/json/networks.json');
-                if (!networksResponse.ok) {
-                    throw new Error('Error al cargar las redes sociales');
-                }
-                const networksData = await networksResponse.json();
-                setNetworks(networksData);
+                const data = await response.json();
+                setCategories(data);
             } catch (err) {
                 setError(err.message);
-                console.error('Error fetching data:', err);
+                console.error('Error fetching categories:', err);
             }
         };
 
-        fetchData();
+        fetchCategories();
     }, []);
 
-    if (error) {
-        return <div className="error-message">Error al cargar el menú: {error}</div>;
+    if(error){
+        return(
+            <div className="d-flex-center-center w-100 h-70-px bg-loading">
+                <p className='text'>Error al cargar el menú: <b className='color-color-1'>{error}</b></p>
+            </div>
+        )
     }
 
-    if (!menuData || !networks) {
-        return <div className="menu-cat-loading">
-            <div className='d-flex-center-left gap-5'>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
-                <div></div>
+    if(!categories){
+        return(
+            <div className="d-flex-center-center w-100 h-70-px bg-loading position-relative">
+                {/* <Spinner/> */}
+                cargando...
             </div>
-            <div className='d-flex-center-center gap-5'>
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-        </div>;
+        )
     }
 
-    const socialIcons = {
-        'Facebook': 'fa-brands fa-facebook',
-        'Instagram': 'fa-brands fa-instagram',
-        'Tik Tok': 'fa-brands fa-tiktok'
+    const categorias = Array.isArray(categories) ? categories : (Array.isArray(categories.categorias) ? categories.categorias : []);
+    const handleCategoryClick = (categoryId) => { setActiveCategory(prev => prev === categoryId ? null : categoryId); };
+    const handleMenuClick = () => { setIsMenuOpen(prev => !prev); };
+    const hasSubmenu = (categoria) => { return Array.isArray(categoria.listas) && categoria.listas.length > 0; };
+    const toArray = (val) => Array.isArray(val) ? val : (val ? [val] : []);
+
+    const renderLinkList = (items) => {
+        const list = toArray(items);
+        if (list.length === 0) return null;
+
+        return (
+            <ul className='submenu-list'>
+                {list.map((item) => (
+                    <li key={uuidv4()}>
+                        <a href={item.link} title={item.texto} className='submenu-list-link'>
+                            {item.image ? (
+                                <img className='submenu-list-link-img' src={item.image} alt={item['image-alt'] || item.texto} />
+                            ) : null}
+                            <div className='position-relative'>
+                                <h4 className='text font-bold first-uppercase'>{item.texto}</h4>
+                                <span className="material-symbols-outlined">chevron_right</span>
+                                {item.estado && <span className='submenu-list-link-status'>{item.estado}</span>}
+                            </div>
+                        </a>
+                    </li>
+                ))}
+            </ul>
+        );
     };
 
-    const getLocationButtonText = () => {
-        if (selectedLocation.distrito) {
-            const isLimaOrCallao = selectedLocation.provincia === 'Lima metropolitana' || 
-                selectedLocation.provincia === 'Provincia constitucional del Callao';
+    const renderLinkSuelto = (item) => (
+        <a href={item.link} title={item.titulo} className='d-flex-center-between gap-10'>
+            {item.image ? (
+                <img className='submenu-list-link-img' src={item.image} alt={item['image-alt'] || item.titulo} />
+            ) : null}
+            <div className='w-100 d-flex-center-between'>
+                <div className='d-flex-column'>
+                    <h4 className='color-color-1 font-bold first-uppercase'>{item.titulo}</h4>
+                    <p className='text first-uppercase'>{item.texto}</p>
+                </div>
 
-            if (isLimaOrCallao) {
-                return `Entrega en ${selectedLocation.distrito}`;
-            } else {
-                return `Envío a ${selectedLocation.distrito}`;
+                <span className="material-symbols-outlined text">chevron_right</span>
+            </div>
+        </a>
+    );
+
+    const renderListaGroup = (listaObj) => {
+        if (!listaObj || typeof listaObj !== 'object') return null;
+
+        const entries = Object.entries(listaObj);
+
+        return entries.map(([key, value]) => {
+            const title = key.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+
+            if (key === 'link-suelto') {
+                return (
+                    <div key={uuidv4()} className='submenu-lista-group submenu-lista-group-link-suelto'>
+                        {toArray(value).map((item) => (
+                            <div key={uuidv4()}>{renderLinkSuelto(item)}</div>
+                        ))}
+                    </div>
+                );
             }
-        }
-        return 'Ingresa tu ubicación';
+
+            return (
+                <div key={uuidv4()} className='submenu-lista-group'>
+                    <h4 className='color-color-1 uppercase font-bold'>{title}</h4>
+                    {renderLinkList(value)}
+                </div>
+            );
+        });
     };
 
-    const getSubcategoryTitle = (key) => {
-        return key
-            .replace(/-/g, ' ')
-            .replace(/_/g, ' ')
-            .split(' ')
-            .map(word => word.charAt(0).toUpperCase() + word.slice(1))
-            .join(' ');
-    };
-
-    return (
-        <div className={`header-bottom-container ${isMenuOpen ? 'active' : ''}`}>
+    return(
+        <div className='header-bottom-container d-flex w-100'>
             <section className='header-bottom'>
-                <nav className='header-bottom-categories'>
-                    <ul className='header-bottom-categories-list'>
-                        {menuData.productos.map((producto, index) => {
-                            return (
-                                <li key={producto.id || index}>
-                                    <a href={producto.link || '/'} title={`${producto['categoría']} | Dormihogar`}>
-                                        <p className='text'>{producto['categoría']}</p>
-                                    </a>
+                <nav className={`menu-container-sub-x ${isMenuOpen ? 'active' : ''}`}>
+                    <ul className='menu-sub-x'>
+                        {categorias.map((categoria, index) => {
+                            const submenu = hasSubmenu(categoria);
+                            const icono = toArray(categoria.icono)[0];
+                            const image1 = toArray(categoria['image-1'])[0];
+                            const image2 = toArray(categoria['image-2'])[0];
 
-                                    <div className='submenu-container'>
-                                        <div className='submenu'>
-                                            <div className='submenu-tag submenu-tag-1'>
-                                                <img src={producto.img || '/assets/imagenes/productos/colchones/cat-banner.png'} alt={producto['img-alt'] || ''}/>
-                                            </div>
+                            return(
+                                <li key={categoria.id ?? uuidv4()}
+                                    className={`menu-li ${activeCategory === categoria.id ? 'active' : ''}`}
+                                    onClick={() => submenu && handleCategoryClick(categoria.id)}
+                                >
+                                    <div className='menu-li-div'>
+                                        <a href={categoria.link} title={`${categoria.categoría} | Kamas`} className='menu-link'>
+                                            {icono?.src ? (
+                                                <img src={icono.src} alt={icono.alt || categoria.categoría}/>
+                                            ) : null}
+                                            <h2 className='first-uppercase'>{categoria.categoría}</h2>
+                                        </a>
 
-                                            <div className='submenu-tag submenu-tag-2'>
-                                                <p className='title text uppercase'>{producto['categoría']}</p>
-
-                                                <div className='submenu-targets'>
-                                                    {producto['sub-categorías'] && producto['sub-categorías'].map((subcategoria, subIndex) => {
-                                                        const keys = Object.keys(subcategoria);
-                                                        const key = keys[0];
-                                                        const items = subcategoria[key];
-
-                                                        return (
-                                                            <div key={subIndex} className='submenu-list-container'>
-                                                                <p className='text uppercase'>{getSubcategoryTitle(key)}</p>
-                                                                <ul>
-                                                                    {items.map((item, idx) => (
-                                                                        <li key={idx}>
-                                                                            <a href={item.link || '/'} title={item['link-title'] || ''}>
-                                                                                <p>{item.marca || item.medida || 'Item'}</p>
-                                                                            </a>
-                                                                        </li>
-                                                                    ))}
-                                                                </ul>
-                                                            </div>
-                                                        );
-                                                    })}
-                                                </div>
-                                            </div>
-                                        </div>
+                                        {submenu && (
+                                            <button type='button' className='menu-link-button'>
+                                                <span className="material-symbols-outlined">keyboard_arrow_down</span>
+                                            </button>
+                                        )}
                                     </div>
+
+                                    {submenu && (
+                                        <div className={`submenu-container-sub-x submenu-container-sub-x-${index + 1} ${activeCategory === categoria.id ? 'active' : ''}`}>
+                                            <nav className='submenu'>
+                                                <div className='submenu-lista-group submenu-lista-group-1'>
+                                                    <p className='block-title text-left color-color-1'>{categoria.categoría}</p>
+
+                                                    {toArray(categoria.textos).map((txt) => (
+                                                        <p key={uuidv4()} className='text first-uppercase'>{txt}</p>
+                                                    ))}
+
+                                                    <a className='margin-left button-link button-link-2' href={categoria.link}>
+                                                        <p className='button-link-text'>Ver todo</p>
+                                                        <span className="material-symbols-outlined">arrow_right_alt</span>
+                                                    </a>
+
+                                                    {image1?.src && (
+                                                        <img src={image1.src} alt={image1.alt || categoria.categoría}/>
+                                                    )}
+                                                </div>
+
+                                                {toArray(categoria.listas).map((listaObj, listaIndex) => {
+                                                    const isLinkSuelto = listaObj && typeof listaObj === 'object' && Object.prototype.hasOwnProperty.call(listaObj, 'link-suelto');
+
+                                                    return (
+                                                        <div key={uuidv4()} className={`submenu-lista-group submenu-lista-group-${listaIndex + 2} ${isLinkSuelto ? 'submenu-lista-group-link-suelto' : ''}`}>
+                                                            {renderListaGroup(listaObj)}
+                                                        </div>
+                                                    );
+                                                })}
+
+                                                {image2?.src && (
+                                                    <div className='submenu-lista-group submenu-lista-group-image-right'>
+                                                        <img loading='lazy' className='submenu-img-large' src={image2.src} alt={image2.alt || categoria.categoría}/>
+                                                    </div>
+                                                )}
+                                            </nav>
+                                        </div>
+                                    )}
                                 </li>
                             );
                         })}
+
+                        <li className='menu-li menu-li-ofert'>
+                            <div className='menu-li-div'>
+                                <a className='menu-link-ofert' href='/productos/ofertas/' title='Ofertas | Kamas'>
+                                    <span className="material-symbols-outlined">sell</span>
+                                    <h2 className='first-uppercase'>Ofertas</h2>
+                                </a>
+                            </div>
+                        </li>
                     </ul>
                 </nav>
 
-                <ul className='header-social-networks'>
-                    {networks.networks.map((network) => (
-                        <li key={network.id}>
-                            <a href={network.link || '/'} title={`${network.name} | Dormihogar`} target='_blank' rel='noreferrer'>
-                                <i className={socialIcons[network.name] || 'fa-brands fa-link'}></i>
-                                <p>{network.name}</p>
-                            </a>
-                        </li>
-                    ))}
-                </ul>
-
-                <div className='header-bottom-tags'>
-                    <button type='button' className='location-button' onClick={onOpenLocationModal}>
-                        <span className="material-symbols-outlined">location_on</span>
-                        <p className='text'>{getLocationButtonText()}</p>
-                    </button>
-
-                    <a href='/mis-favoritos/' className='header-fav-button'>
-                        <b className='color-white'>{favoritesCount}</b>
-                        <span className="material-symbols-outlined">favorite</span>
-                        <p className='text'>Mis favoritos</p>
-                    </a>
-                </div>
+                {/* <SearchBar/> */}
             </section>
         </div>
-    );
+    )
 }
 
 export default Bottom;

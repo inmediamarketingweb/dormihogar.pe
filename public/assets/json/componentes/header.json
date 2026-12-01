@@ -1,487 +1,1145 @@
-{
-    "productos":[
+  {
+    "categorias":[
         {
             "id": 1,
-            "categoría": "Colchones",
-            "link": "/productos/colchones/",
-            "img": "/assets/imagenes/productos/colchones/cat-banner.png",
-            "img-alt": "Colchones | Dormihogar",
-            "sub-categorías":[
+            "icono":[
                 {
-                    "marcas":[
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/colchones.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "colchones",
+            "link": "/productos/colchones/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "modelos":[
                         {
-                            "marca": "Paraiso",
-                            "link": "/productos/colchones/?marca=paraiso",
-                            "link-title": "Colchones Paraiso | Dormihogar"
+                            "texto": "Adel",
+                            "link": "/productos/colchones/?modelo-de-colchón=adel",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/adel.png",
+                            "image-alt": "Colchón adel | Kamas"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/colchones/?marca=kamas",
-                            "link-title": "Colchones Kamas | Dormihogar"
+                            "texto": "Rucay",
+                            "link": "/productos/colchones/?modelo-de-colchón=rucay",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/rucay.png",
+                            "image-alt": "Colchón rucay | Kamas"
                         },
                         {
-                            "marca": "El Cisne",
-                            "link": "/productos/colchones/?marca=el+cisne",
-                            "link-title": "Colchones El Cisne | Dormihogar"
+                            "texto": "Sarki",
+                            "link": "/productos/colchones/?modelo-de-colchón=sarki",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/sarki.png",
+                            "image-alt": "Colchón sarki | Kamas"
                         },
                         {
-                            "marca": "Komfort",
-                            "link": "/productos/colchones/?marca=komfort",
-                            "link-title": "Colchones Komfort | Dormihogar"
+                            "texto": "Safynnte",
+                            "link": "/productos/colchones/?modelo-de-colchón=safynnte",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/safynnte.png",
+                            "image-alt": "Colchón safynnte | Kamas"
                         },
                         {
-                            "marca": "Ver todos",
-                            "link": "/productos/colchones/",
-                            "link-title": "Colchones | Dormihogar"
+                            "texto": "Der prinz",
+                            "link": "/productos/colchones/?modelo-de-colchón=der-prinz",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/der-prinz.png",
+                            "image-alt": "Colchón der prinz | Kamas"
+                        },
+                        {
+                            "texto": "Thameo pocket",
+                            "link": "/productos/colchones/?modelo-de-colchón=thameo-pocket",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/thameo-pocket.png",
+                            "image-alt": "Colchón thameo pocket | Kamas"
+                        },
+                        {
+                            "texto": "Ramat",
+                            "link": "/productos/colchones/?modelo-de-colchón=ramat",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/ramat.png",
+                            "image-alt": "Colchón ramat | Kamas"
+                        },
+                        {
+                            "texto": "Nesie",
+                            "link": "/productos/colchones/?modelo-de-colchón=nesie",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/nesie.png",
+                            "image-alt": "Colchón nesie | Kamas"
+                        },
+                        {
+                            "texto": "Norole",
+                            "link": "/productos/colchones/?modelo-de-colchón=norole",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/norole.png",
+                            "image-alt": "Colchón norole | Kamas"
+                        },
+                        {
+                            "texto": "Thaleo pocket",
+                            "link": "/productos/colchones/?modelo-de-colchón=thaleo-pocket",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/thaleo-pocket.png",
+                            "image-alt": "Colchón thaleo pocket | Kamas"
+                        },
+                        {
+                            "texto": "Konig",
+                            "link": "/productos/colchones/?modelo-de-colchón=konig",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/konig.png",
+                            "image-alt": "Colchón konig | Kamas"
+                        },
+                        {
+                            "texto": "Yurmale pocket",
+                            "link": "/productos/colchones/?modelo-de-colchón=pocket-yurmale",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/yurmale.png",
+                            "image-alt": "Colchón pocket yurmale | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los modelos",
+                            "link": "/productos/colchones/"
+                        }
+                    ]
+                },
+                {
+                    "tipo-/-tecnología":[
+                        {
+                            "texto": "Resortes",
+                            "link": "/productos/colchones/?tipo=bonell",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/resortes-bonell.png",
+                            "image-alt": "Colchones de resortes bonell | Kamas"
+                        },
+                        {
+                            "texto": "Pocket",
+                            "link": "/productos/colchones/?tipo=pocket",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/resortes-pocket.png",
+                            "image-alt": "Colchones de resortes pocket | Kamas"
+                        },
+                        {
+                            "texto": "Espuma",
+                            "link": "/productos/colchones/?tipo=espuma",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/colchones-de-espuma.png",
+                            "image-alt": "Colchones de espuma | Kamas"
+                        },
+                        {
+                            "estado": "Proximamente",
+                            "texto": "Viscoelásticos",
+                            "link": "/productos/colchones/?tipo=viscoelásticos",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/colchones-viscoelasticos.png",
+                            "image-alt": "Colchones de espuma viscoelástica | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los tipos",
+                            "link": "/productos/colchones/"
+                        }
+                    ]
+                },
+                {
+                    "nivel-de-firmeza":[
+                        {
+                            "id": 1,
+                            "texto": "suave",
+                            "link": "/productos/colchones/?nivel-de-confort=suave",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/suave.png",
+                            "image-alt": "Colchones suaves | Kamas"
+                        },
+                        {
+                            "id": 2,
+                            "texto": "medio suave",
+                            "link": "/productos/colchones/?nivel-de-confort=medio-suave",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/medio-suave.png",
+                            "image-alt": "Colchones medios suaves | Kamas"
+                        },
+                        {
+                            "id": 3,
+                            "texto": "intermedio",
+                            "link": "/productos/colchones/?nivel-de-confort=intermedio",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/intermedio.png",
+                            "image-alt": "Colchones intermedios | Kamas"
+                        },
+                        {
+                            "id": 4,
+                            "texto": "firme",
+                            "link": "/productos/colchones/?nivel-de-confort=firme",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/firme.png",
+                            "image-alt": "Colchones firmes | Kamas"
+                        },
+                        {
+                            "id": 5,
+                            "texto": "muy firme",
+                            "link": "/productos/colchones/?nivel-de-confort=muy-firme",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/colchones/muy-firme.png",
+                            "image-alt": "Colchones firmes | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los tipos",
+                            "link": "/productos/colchones/"
                         }
                     ]
                 },
                 {
                     "medidas":[
                         {
-                            "medida": "Cuna",
-                            "link": "/productos/colchones/cuna/",
-                            "link-title": "Colchones Cuna | Dormihogar"
+                            "texto": "cuna",
+                            "link": "/productos/colchones/?tamaño=cuna"
                         },
                         {
-                            "medida": "1 plaza",
-                            "link": "/productos/colchones/1-plaza/",
-                            "link-title": "Colchones 1 plaza | Dormihogar"
+                            "texto": "1 plaza",
+                            "link": "/productos/colchones/?tamaño=1-plaza"
                         },
                         {
-                            "medida": "1 plaza y media",
-                            "link": "/productos/colchones/1-plaza-y-media/",
-                            "link-title": "Colchones 1 plaza y media | Dormihogar"
+                            "texto": "1 plaza y media",
+                            "link": "/productos/colchones/?tamaño=1-plaza-y-media"
                         },
                         {
-                            "medida": "2 plazas",
-                            "link": "/productos/colchones/2-plazas/",
-                            "link-title": "Colchones 2 plazas | Dormihogar"
+                            "texto": "2 plazas",
+                            "link": "/productos/colchones/?tamaño=2-plazas"
                         },
                         {
-                            "medida": "Queen",
-                            "link": "/productos/colchones/queen/",
-                            "link-title": "Colchones Queen | Dormihogar"
+                            "texto": "queen",
+                            "link": "/productos/colchones/?tamaño=queen"
                         },
                         {
-                            "medida": "King",
-                            "link": "/productos/colchones/king/",
-                            "link-title": "Colchones King | Dormihogar"
+                            "texto": "king",
+                            "link": "/productos/colchones/?tamaño=king"
+                        },
+                        {
+                            "estado": "Nuevo",
+                            "texto": "4 plazas",
+                            "link": "/productos/colchones/?tamaño=4-plazas"
+                        },
+                        {
+                            "texto": "Ver todas las medidas",
+                            "link": "/productos/colchones/"
                         }
                     ]
+                },
+                {
+                    "link-suelto":[
+                        {
+                            "titulo": "A medida",
+                            "texto": "¿Necesitas un colchón de una medida especial? Nosotros lo haremos posible",
+                            "link": "/productos/colchones/medida-personalizada/",
+                            "image": "https://homesleep.pe/assets/imagenes/productos/colchones/1.webp",
+                            "image-alt": "Colchones | Kamas"
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/colchones-1.png",
+                    "alt": "Colchones Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/colchones-2.png",
+                    "alt": "Colchones kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/colchones/galeria.png",
+                    "alt": "Colchones Kamas",
+                    "link": "/productos/colchones/galeria/"
                 }
             ]
         },
         {
             "id": 2,
-            "categoría": "Camas box tarimas",
-            "link": "/productos/camas-box-tarimas/",
-            "img": "/assets/imagenes/productos/camas-box-tarimas/cat-banner.png",
-            "img-alt": "Camas box tarimas | Dormihogar",
-            "sub-categorías":[
+            "icono":[
                 {
-                    "marcas":[
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/camas.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "camas",
+            "link": "/productos/camas/",
+            "textos":[
+                "Bases con diseños americanos, europeos con o sin cajones... son la base de un buen descanso."
+            ],
+            "listas":[
+                {
+                    "tipos-de-camas":[
                         {
-                            "marca": "Paraiso",
-                            "link": "/productos/camas-box-tarimas/?marca=paraiso",
-                            "link-title": "Camas box tarimas Paraiso | Dormihogar"
+                            "texto": "Americanas",
+                            "link": "/productos/camas/?línea=americanas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/americanas.png",
+                            "image-alt": "Camas americanas | Kamas"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/camas-box-tarimas/?marca=kamas",
-                            "link-title": "Camas box tarimas Kamas | Dormihogar"
+                            "texto": "Europeas",
+                            "link": "/productos/camas/?línea=europeas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/europeas.png",
+                            "image-alt": "Camas europeas | Kamas"
                         },
                         {
-                            "marca": "El Cisne",
-                            "link": "/productos/camas-box-tarimas/?marca=el+cisne",
-                            "link-title": "Camas box tarimas El Cisne | Dormihogar"
+                            "texto": "Clásicas de madera",
+                            "link": "/productos/camas/?línea=clásicas-de-madera",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/de-madera.png",
+                            "image-alt": "Camas clásicas de madera | Kamas"
                         },
                         {
-                            "marca": "Komfort",
-                            "link": "/productos/camas-box-tarimas/?marca=komfort",
-                            "link-title": "Camas box tarimas Komfort | Dormihogar"
+                            "texto": "Camas espacios",
+                            "link": "/productos/camas/?línea=box-espacios",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/espacio.png",
+                            "image-alt": "Camas espacio | Kamas"
                         },
                         {
-                            "marca": "Ver todos",
-                            "link": "/productos/camas-box-tarimas/",
-                            "link-title": "Camas box tarimas | Dormihogar"
+                            "texto": "Camarotes",
+                            "link": "/productos/camas/?línea=camarotes",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/camarotes.png",
+                            "image-alt": "Camarotes | Kamas"
+                        },
+                        {
+                            "texto": "Infantiles",
+                            "link": "/productos/camas/?línea=infantiles",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/infantiles.png",
+                            "image-alt": "Camas infantiles | Kamas"
+                        },
+                        {
+                            "texto": "Cunas",
+                            "link": "/productos/camas/?tamaño=cuna",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/cunas.png",
+                            "image-alt": "Cunas | Kamas"
+                        },
+                        {
+                            "texto": "Divanes",
+                            "link": "/productos/camas/?línea=divanes",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/divanes.png",
+                            "image-alt": "Camas divanes | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "camas-especiales":[
+                        {
+                            "estado": "Nuevo",
+                            "texto": "Smart",
+                            "link": "/productos/camas/?línea=smart",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/smart.png",
+                            "image-alt": "Camas smart | Kamas"
+                        },
+                        {
+                            "texto": "Nube",
+                            "link": "/productos/camas/?línea=nube",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/nube.png",
+                            "image-alt": "Camas nube | Kamas"
+                        },
+                        {
+                            "estado": "Nuevo",
+                            "texto": "Talladas",
+                            "link": "/productos/camas/?línea=talladas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/talladas.png",
+                            "image-alt": "Camas talladas | Kamas"
+                        },
+                        {
+                            "estado": "Nuevo",
+                            "texto": "Acero inoxidable",
+                            "link": "/productos/camas/?línea=acero-inoxidable",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/de-acero.png",
+                            "image-alt": "Camas de acero inoxidable | Kamas"
+                        },
+                        {
+                            "texto": "Circulares",
+                            "link": "/productos/camas/?línea=circulares",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/circulares.png",
+                            "image-alt": "Camas circulares | Kamas"
+                        },
+                        {
+                            "texto": "Camas con veladores",
+                            "link": "/productos/camas/?veladores=si",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/con-veladores.png",
+                            "image-alt": "Camas con veladores | Kamas"
+                        },
+                        {
+                            "texto": "Camas con baúl",
+                            "link": "/productos/camas/?baúl=si",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/camas/con-baul.png",
+                            "image-alt": "Camas con baúl | Kamas"
                         }
                     ]
                 },
                 {
                     "medidas":[
                         {
-                            "medida": "1 plaza y media",
-                            "link": "/productos/camas-box-tarimas/1-plaza-y-media/",
-                            "link-title": "Camas box tarimas 1 plaza y media | Dormihogar"
+                            "texto": "Cuna",
+                            "link": "/productos/camas/?tamaño=cuna"
                         },
                         {
-                            "medida": "2 plazas",
-                            "link": "/productos/camas-box-tarimas/2-plazas/",
-                            "link-title": "Camas box tarimas 2 plazas | Dormihogar"
+                            "texto": "1 plaza",
+                            "link": "/productos/camas/?tamaño=1-plaza"
                         },
                         {
-                            "medida": "Queen",
-                            "link": "/productos/camas-box-tarimas/queen/",
-                            "link-title": "Camas box tarimas Queen | Dormihogar"
+                            "texto": "1 plaza y media",
+                            "link": "/productos/camas/?tamaño=1-plaza-y-media"
                         },
                         {
-                            "medida": "King",
-                            "link": "/productos/camas-box-tarimas/king/",
-                            "link-title": "Camas box tarimas King | Dormihogar"
+                            "texto": "2 plazas",
+                            "link": "/productos/camas/?tamaño=2-plazas"
                         },
                         {
-                            "medida": "Ver todos",
-                            "link": "/productos/camas-box-tarimas/",
-                            "link-title": "Camas box tarimas | Dormihogar"
+                            "texto": "queen",
+                            "link": "/productos/camas/?tamaño=queen"
+                        },
+                        {
+                            "texto": "king",
+                            "link": "/productos/camas/?tamaño=king"
+                        },
+                        {
+                            "estado": "Nuevo",
+                            "texto": "4 plazas",
+                            "link": "/productos/camas/?tamaño=4-plazas"
+                        },
+                        {
+                            "texto": "Ver todas las medidas",
+                            "link": "/productos/camas/"
                         }
                     ]
+                },
+                {
+                    "link-suelto":[
+                        {
+                            "titulo": "Bases y tarimas",
+                            "texto": "Bases tapizadas, tarimas, con baúl y más",
+                            "link": "/productos/camas/?línea=bases-y-tarimas",
+                            "image": "https://kamas.pe/assets/imagenes/productos/camas-box-tarimas/bases-y-tarimas.jpg",
+                            "image-alt": ""
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/camas-1.png",
+                    "alt": "Camas Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/camas-2.png",
+                    "alt": "Camas Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/camas-box-tarimas/galeria.png",
+                    "alt": "Camas Kamas",
+                    "link": "/productos/camas/galeria/"
                 }
             ]
         },
         {
             "id": 3,
-            "categoría": "Dormitorios",
-            "link": "/productos/dormitorios/",
-            "img": "/assets/imagenes/productos/dormitorios/cat-banner.png",
-            "img-alt": "Dormitorios | Dormihogar",
-            "sub-categorías":[
+            "icono":[
                 {
-                    "marcas":[
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/dormitorios.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "dormitorios",
+            "link": "/productos/dormitorios/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "tipos-de-dormitorios":[
                         {
-                            "marca": "Paraiso",
-                            "link": "/productos/dormitorios/?marca=paraiso",
-                            "link-title": "Dormitorios Paraiso | Dormihogar"
+                            "texto": "Americanos",
+                            "link": "/productos/dormitorios/?línea=americanos",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/americanos.png",
+                            "image-alt": "Dormitorios americanos | Kamas"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/dormitorios/?marca=kamas",
-                            "link-title": "Dormitorios Kamas | Dormihogar"
+                            "texto": "Europeos",
+                            "link": "/productos/dormitorios/?línea=europeos",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/europeos.png",
+                            "image-alt": "Dormitorios europeos | Kamas"
                         },
                         {
-                            "marca": "El Cisne",
-                            "link": "/productos/dormitorios/?marca=el+cisne",
-                            "link-title": "Dormitorios El Cisne | Dormihogar"
+                            "texto": "Clásicos de madera",
+                            "link": "/productos/dormitorios/?línea=clásicos-de-madera",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/madera.png",
+                            "image-alt": "Dormitorios clásicos de madera | Kamas"
                         },
                         {
-                            "marca": "Komfort",
-                            "link": "/productos/dormitorios/?marca=komfort",
-                            "link-title": "Dormitorios Komfort | Dormihogar"
+                            "texto": "Sistema espacio",
+                            "link": "/productos/dormitorios/?línea=box-espacios",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/espacio.png",
+                            "image-alt": "Dormitorios espacio | Kamas"
                         },
                         {
-                            "marca": "Ver todos",
-                            "link": "/productos/dormitorios/",
-                            "link-title": "Dormitorios | Dormihogar"
+                            "texto": "Camarotes",
+                            "link": "/productos/dormitorios/?línea=camarotes",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/camarotes.png",
+                            "image-alt": "Dormitorios camarotes | Kamas"
+                        },
+                        {
+                            "texto": "Infantiles",
+                            "link": "/productos/dormitorios/?línea=infantiles",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/infantiles.png",
+                            "image-alt": "Dormitorios infantiles | Kamas"
+                        },
+                        {
+                            "texto": "Cunas",
+                            "link": "/productos/dormitorios/?línea=cunas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/cuna.png",
+                            "image-alt": "Dormitorios cunas | Kamas"
+                        },
+                        {
+                            "texto": "Divanes",
+                            "link": "/productos/dormitorios/?línea=divanes",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/divan.png",
+                            "image-alt": "Dormitorios divanes | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "dormitorios-especiales":[
+                        {
+                            "texto": "dormitorios smart",
+                            "link": "/productos/dormitorios/?línea=smart",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/smart.png",
+                            "image-alt": "Dormitorios smart | Kamas"
+                        },
+                        {
+                            "texto": "dormitorios nube",
+                            "link": "/productos/dormitorios/?línea=nube",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/nube.png",
+                            "image-alt": "Dormitorios nube | Kamas"
+                        },
+                        {
+                            "texto": "dormitorios tallados",
+                            "link": "/productos/dormitorios/?línea=tallados",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/tallados.png",
+                            "image-alt": "Dormitorios tallados | Kamas"
+                        },
+                        {
+                            "texto": "dormitorios de acero inoxidable",
+                            "link": "/productos/dormitorios/?línea=acero-inoxidable",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/de-acero.png",
+                            "image-alt": "Dormitorios de acero | Kamas"
+                        },
+                        {
+                            "texto": "dormitorios circulares",
+                            "link": "/productos/dormitorios/?línea=circulares",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/dormitorios/circulares.png",
+                            "image-alt": "Dormitorios circulares | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los dormitorios",
+                            "link": "/productos/dormitorios/"
                         }
                     ]
                 },
                 {
                     "medidas":[
                         {
-                            "medida": "1 plaza y media",
-                            "link": "/productos/dormitorios/1-plaza-y-media/",
-                            "link-title": "Dormitorios 1 plaza y media | Dormihogar"
+                            "texto": "cuna",
+                            "link": "/productos/dormitorios/?tamaño=cuna"
                         },
                         {
-                            "medida": "2 plazas",
-                            "link": "/productos/dormitorios/2-plazas/",
-                            "link-title": "Dormitorios 2 plazas | Dormihogar"
+                            "texto": "1 plaza",
+                            "link": "/productos/dormitorios/?tamaño=1-plaza"
                         },
                         {
-                            "medida": "Queen",
-                            "link": "/productos/dormitorios/queen/",
-                            "link-title": "Dormitorios Queen | Dormihogar"
+                            "texto": "1 plaza y media",
+                            "link": "/productos/dormitorios/?tamaño=1-plaza-y-media"
                         },
                         {
-                            "medida": "King",
-                            "link": "/productos/dormitorios/king/",
-                            "link-title": "Dormitorios King | Dormihogar"
+                            "texto": "2 plazas",
+                            "link": "/productos/dormitorios/?tamaño=2-plazas"
                         },
                         {
-                            "medida": "4 plazas",
-                            "link": "/productos/dormitorios/4-plazas/",
-                            "link-title": "Dormitorios 4 plazas | Dormihogar"
+                            "texto": "queen",
+                            "link": "/productos/dormitorios/?tamaño=queen"
                         },
                         {
-                            "medida": "Ver todos",
-                            "link": "/productos/dormitorios/",
-                            "link-title": "Dormitorios | Dormihogar"
+                            "texto": "king",
+                            "link": "/productos/dormitorios/?tamaño=king"
+                        },
+                        {
+                            "texto": "4 plazas",
+                            "link": "/productos/dormitorios/?tamaño=4-plazas"
+                        },
+                        {
+                            "texto": "ver todos",
+                            "link": "/productos/dormitorios/"
                         }
                     ]
+                },
+                {
+                    "link-suelto":[
+                        {
+                            "titulo": "Sin cabecera",
+                            "texto": "Sin perder elegancia ni calidad",
+                            "link": "/productos/camas/?línea=sin-cabecera",
+                            "image": "https://homesleep.pe/assets/imagenes/productos/complementos/1.webp",
+                            "image-alt": "Dormitorios sin cabeceras | Kamas"
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/dormitorios-1.png",
+                    "alt": "Dormitorios Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/dormitorios-2.png",
+                    "alt": "Dormitorios Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/dormitorios/galeria.png",
+                    "alt": "Dormitorios Kamas",
+                    "link": "/productos/dormitorios/galeria/"
                 }
             ]
         },
         {
             "id": 4,
-            "categoría": "Camas funcionales",
-            "link": "/productos/camas-funcionales/",
-            "img": "/assets/imagenes/productos/camas-funcionales/cat-banner.png",
-            "img-alt": "Camas funcionales | Dormihogar",
-            "sub-categorías":[
+            "icono":[
                 {
-                    "marcas":[
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/cabeceras.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "cabeceras",
+            "link": "/productos/cabeceras/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "colecciones":[
                         {
-                            "marca": "Paraiso",
-                            "link": "/productos/camas-funcionales/?marca=paraiso",
-                            "link-title": "Camas funcionales Paraiso | Dormihogar"
+                            "texto": "cabeceras tapizadas",
+                            "link": "/productos/cabeceras/?colección=tapizadas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/tapizadas.png",
+                            "image-alt": "Cabeceras tapizadas | Kamas"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/camas-funcionales/?marca=kamas",
-                            "link-title": "Camas funcionales Kamas | Dormihogar"
+                            "texto": "de madera",
+                            "link": "/productos/cabeceras/?colección=de-madera"
                         },
                         {
-                            "marca": "El Cisne",
-                            "link": "/productos/camas-funcionales/?marca=el+cisne",
-                            "link-title": "Camas funcionales El Cisne | Dormihogar"
+                            "texto": "talladas",
+                            "link": "/productos/cabeceras/?colección=talladas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/talladas.png",
+                            "image-alt": "Cabeceras talladas | Kamas"
                         },
                         {
-                            "marca": "Komfort",
-                            "link": "/productos/camas-funcionales/?marca=komfort",
-                            "link-title": "Camas funcionales Komfort | Dormihogar"
+                            "texto": "de acero inoxidable",
+                            "link": "/productos/cabeceras/?colección=acero-inoxidable",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/acero.png",
+                            "image-alt": "Cabeceras de acero inoxidable | Kamas"
                         },
                         {
-                            "marca": "Ver todos",
-                            "link": "/productos/camas-funcionales/",
-                            "link-title": "Camas funcionales | Dormihogar"
+                            "texto": "Ver todas las colecciones",
+                            "link": "/productos/cabeceras/"
                         }
                     ]
                 },
                 {
-                    "Modelos":[
+                    "formatos":[
                         {
-                            "medida": "Box espacios",
-                            "link": "/productos/camas-funcionales/box-espacio/",
-                            "link-title": "Box espacios | Dormihogar"
+                            "texto": "Aéreas",
+                            "link": "/productos/cabeceras/?tipo-de-cabecera=aéreas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/aereas.png",
+                            "image-alt": "Cabeceras aéreas | Kamas"
                         },
                         {
-                            "medida": "Cama divan",
-                            "link": "/productos/camas-funcionales/cama-divan/",
-                            "link-title": "Box espacios | Dormihogar"
+                            "texto": "Con patas",
+                            "link": "/productos/cabeceras/?tipo-de-cabecera=aéreas-con-patas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/aereas-con-patas.png",
+                            "image-alt": "Cabeceras aéreas con patas | Kamas"
                         },
                         {
-                            "medida": "Camarotes",
-                            "link": "/productos/camas-funcionales/camarotes/",
-                            "link-title": "Camarotes | Dormihogar"
+                            "texto": "Completas - Pedestales",
+                            "link": "/productos/cabeceras/?tipo-de-cabecera=pedestales",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/pedestales.png",
+                            "image-alt": "Cabeceras pedestales | Kamas"
                         },
                         {
-                            "medida": "Cunas",
-                            "link": "/productos/camas-funcionales/cunas/",
-                            "link-title": "Cunas | Dormihogar"
+                            "texto": "De pared - Modulares",
+                            "link": "/productos/cabeceras/?tipo-de-cabecera=modulares",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/modulares.png",
+                            "image-alt": "Cabeceras modulares | Kamas"
                         },
                         {
-                            "medida": "Camas infantiles",
-                            "link": "/productos/camas-funcionales/camas-infantiles/",
-                            "link-title": "Camas infantiles | Dormihogar"
-                        },
-                        {
-                            "medida": "Ver todos",
-                            "link": "/productos/camas-funcionales/",
-                            "link-title": "Camas funcionales | Dormihogar"
+                            "texto": "Ver todos",
+                            "link": "/productos/cabeceras/"
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": 5,
-            "categoría": "Cabeceras",
-            "link": "/productos/cabeceras/",
-            "img": "/assets/imagenes/productos/cabeceras/cat-banner.png",
-            "img-alt": "Cabeceras | Dormihogar",
-            "sub-categorías":[
+                },
                 {
-                    "marcas":[
+                    "especiales":[
                         {
-                            "marca": "Paraiso",
-                            "link": "/productos/cabeceras/?marca=paraiso",
-                            "link-title": "Cabeceras Paraiso | Dormihogar"
+                            "texto": "Con LED",
+                            "link": "/productos/cabeceras/?colección=con-led"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/cabeceras/?marca=kamas",
-                            "link-title": "Cabeceras Kamas | Dormihogar"
+                            "texto": "Con veladores integrados",
+                            "link": "/productos/cabeceras/?colección=con-veladores-integrados",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/con-veladores.png",
+                            "image-alt": "Cabeceras con veladores | Kamas"
                         },
                         {
-                            "marca": "El Cisne",
-                            "link": "/productos/cabeceras/?marca=el+cisne",
-                            "link-title": "Cabeceras El Cisne | Dormihogar"
+                            "texto": "Con almacenamiento",
+                            "link": "/productos/cabeceras/?colección=con-almacenamiento",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/con-almacenamiento.png",
+                            "image-alt": "Cabeceras con almacenamiento | Kamas"
                         },
                         {
-                            "marca": "Komfort",
-                            "link": "/productos/cabeceras/?marca=komfort",
-                            "link-title": "Cabeceras Komfort | Dormihogar"
+                            "texto": "Para camas circulares",
+                            "link": "/productos/cabeceras/?colección=para-camas-circulares",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/circulares.png",
+                            "image-alt": "Cabeceras circulares | Kamas"
                         },
                         {
-                            "marca": "Ver todos",
+                            "texto": "Cabeceras a medidas",
+                            "link": "/productos/cabeceras/a-medida/",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/a-medida.png",
+                            "image-alt": "Cabeceras a medida | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los modelos",
                             "link": "/productos/cabeceras/",
-                            "link-title": "Cabeceras | Dormihogar"
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/cabeceras/ver-todos-1.png",
+                            "image-alt": "Cabeceras | Kamas"
                         }
                     ]
                 },
                 {
                     "medidas":[
                         {
-                            "medida": "1 plaza y media",
-                            "link": "/productos/cabeceras/1-plaza-y-media/",
-                            "link-title": "Cabeceras 1 plaza y media | Dormihogar"
+                            "texto": "1 plaza",
+                            "link": "/productos/cabeceras/?tamaño=1-plaza"
                         },
                         {
-                            "medida": "2 plazas",
-                            "link": "/productos/cabeceras/2-plazas/",
-                            "link-title": "Cabeceras 2 plazas | Dormihogar"
+                            "texto": "1 plaza y media",
+                            "link": "/productos/cabeceras/?tamaño=1-plaza-y-media"
                         },
                         {
-                            "medida": "Queen",
-                            "link": "/productos/cabeceras/queen/",
-                            "link-title": "Cabeceras Queen | Dormihogar"
+                            "texto": "2 plazas",
+                            "link": "/productos/cabeceras/?tamaño=2-plazas"
                         },
                         {
-                            "medida": "King",
-                            "link": "/productos/cabeceras/king/",
-                            "link-title": "Cabeceras King | Dormihogar"
+                            "texto": "queen",
+                            "link": "/productos/cabeceras/?tamaño=queen"
                         },
                         {
-                            "medida": "Ver todos",
-                            "link": "/productos/cabeceras/",
-                            "link-title": "Cabeceras | Dormihogar"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": 6,
-            "categoría": "Sofás",
-            "link": "/productos/sofas/",
-            "img": "/assets/imagenes/productos/sofas/cat-banner.png",
-            "img-alt": "Sofás | Dormihogar",
-            "sub-categorías":[
-                {
-                    "marcas":[
-                        {
-                            "marca": "Paraiso",
-                            "link": "/productos/sofas/?marca=paraiso",
-                            "link-title": "Camas funcionales Paraiso | Dormihogar"
+                            "texto": "king",
+                            "link": "/productos/cabeceras/?tamaño=king"
                         },
                         {
-                            "marca": "Kamas",
-                            "link": "/productos/sofas/?marca=kamas",
-                            "link-title": "Camas funcionales Kamas | Dormihogar"
-                        },
-                        {
-                            "marca": "El Cisne",
-                            "link": "/productos/sofas/?marca=el+cisne",
-                            "link-title": "Camas funcionales El Cisne | Dormihogar"
-                        },
-                        {
-                            "marca": "Komfort",
-                            "link": "/productos/sofas/?marca=komfort",
-                            "link-title": "Camas funcionales Komfort | Dormihogar"
-                        },
-                        {
-                            "marca": "Ver todos",
-                            "link": "/productos/sofas/",
-                            "link-title": "Sofás | Dormihogar"
+                            "texto": "Ver todas las medidas",
+                            "link": "/productos/cabeceras/"
                         }
                     ]
                 },
                 {
-                    "Modelos":[
+                    "link-suelto":[
                         {
-                            "medida": "Juegos de sala",
-                            "link": "/productos/sofas/juegos-de-sala/",
-                            "link-title": "Juegos de sala | Dormihogar"
-                        },
-                        {
-                            "medida": "Seccionales",
-                            "link": "/productos/sofas/seccionales/",
-                            "link-title": "Seccionales | Dormihogar"
-                        },
-                        {
-                            "medida": "Sofá cama",
-                            "link": "/productos/sofas/sofa-cama/",
-                            "link-title": "Sofá cama | Dormihogar"
-                        },
-                        {
-                            "medida": "Reclinables",
-                            "link": "/productos/sofas/reclinables/",
-                            "link-title": "Reclinables | Dormihogar"
-                        },
-                        {
-                            "medida": "Sofás y sillones",
-                            "link": "/productos/sofas/sofas-y-sillones/",
-                            "link-title": "Sofás y sillones | Dormihogar"
-                        },
-                        {
-                            "medida": "Mecedoras",
-                            "link": "/productos/sofas/mecedoras/",
-                            "link-title": "Mecedoras | Dormihogar"
-                        },
-                        {
-                            "medida": "Butacas",
-                            "link": "/productos/sofas/butacas/",
-                            "link-title": "Butacas | Dormihogar"
-                        },
-                        {
-                            "medida": "Ver todos",
-                            "link": "/productos/sofas/",
-                            "link-title": "Sofás | Dormihogar"
+                            "titulo": "Cabeceras infantiles",
+                            "texto": "Bases tapizadas, tarimas, con baúl y más.",
+                            "link": "/productos/cabeceras/?línea=infantiles",
+                            "image": "https://homesleep.pe/assets/imagenes/productos/complementos/1.webp",
+                            "image-alt": ""
                         }
                     ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/cabeceras-1.png",
+                    "alt": "Cabeceras Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/cabeceras-2.png",
+                    "alt": "Cabeceras Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/dormitorios/galeria.png",
+                    "alt": "Cabeceras Kamas",
+                    "link": "/productos/dormitorios/galeria/"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "icono":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/sofas.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "sófas",
+            "link": "/productos/sofas/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "tipos-de-sófas":[
+                        {
+                            "texto": "Sófas fijos",
+                            "link": "/productos/sofas/?línea=juegos-de-sala",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/fijos.png",
+                            "image-alt": "Juegos de salas | Kamas"
+                        },
+                        {
+                            "texto": "Seccionales",
+                            "link": "/productos/sofas/?línea=seccinales",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/seccionales.png",
+                            "image-alt": "Seccionales | Kamas"
+                        },
+                        {
+                            "texto": "Sófas camas",
+                            "link": "/productos/sofas/?línea=sófas-camas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/sofa-cama.png",
+                            "image-alt": "Sófa camas | Kamas"
+                        },
+                        {
+                            "texto": "Reclinables",
+                            "link": "/productos/sofas/?línea=reclinables",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/reclinables.png",
+                            "image-alt": "Reclinables | Kamas"
+                        },
+                        {
+                            "texto": "Juegos de sala",
+                            "link": "/productos/sofas/?línea=mecedoras",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/juegos-de-sala.png",
+                            "image-alt": "Juegos de sala | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos los sófas",
+                            "link": "/productos/sofas/"
+                        }
+                    ]
+                },
+                {
+                    "sillones-y-asientos":[
+                        {
+                            "texto": "sillones",
+                            "link": "/productos/sofas/?línea=sillones",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/sillones.png",
+                            "image-alt": "Sillones | Kamas"
+                        },
+                        {
+                            "texto": "butacas",
+                            "link": "/productos/sofas/?línea=butacas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/butacas.png",
+                            "image-alt": "Butacas | Kamas"
+                        },
+                        {
+                            "texto": "mecedoras",
+                            "link": "/productos/sofas/?línea=mecedoras",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/mecedoras.png",
+                            "image-alt": "Mecedoras | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos",
+                            "link": "/productos/sofas/"
+                        }
+                    ]
+                },
+                {
+                    "colecciones":[
+                        {
+                            "texto": "Tapizados",
+                            "link": "/productos/sofas/?colección=tapizados",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/sofas-2.png",
+                            "image-alt": "Sófas tapizados | Kamas"
+                        },
+                        {
+                            "texto": "De madera",
+                            "link": "/productos/sofas/?colección=de-madera",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/de-madera.png",
+                            "image-alt": "Sófas de madera | Kamas"
+                        },
+                        {
+                            "texto": "Tallados",
+                            "link": "/productos/sofas/?colección=tallados",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/tallados.png",
+                            "image-alt": "Sófas tallados | Kamas"
+                        },
+                        {
+                            "texto": "Acero inoxidable",
+                            "link": "/productos/sofas/?colección=acero-inoxidable",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/muebles/de-acero.png",
+                            "image-alt": "Sófas de acero | Kamas"
+                        },
+                        {
+                            "texto": "Ver todos las colecciones",
+                            "link": "/productos/cabeceras/"
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/sofas-1.png",
+                    "alt": "Cabeceras Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/sofas-2.png",
+                    "alt": "Cabeceras Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/sofas/galeria.png",
+                    "alt": "Sofás Kamas",
+                    "link": "/productos/sofas/galeria/"
                 }
             ]
         },
         {
             "id": 7,
-            "categoría": "Complementos",
-            "link": "/productos/complementos/",
-            "img": "/assets/imagenes/productos/complementos/cat-banner.png",
-            "img-alt": "Complementos | Dormihogar",
-            "sub-categorías":[
+            "icono":[
                 {
-                    "Modelos":[
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/pet.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "pet",
+            "link": "/productos/pet/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "camas-y-descanso":[
                         {
-                            "medida": "Veladores",
-                            "link": "/productos/complementos/veladores/",
-                            "link-title": "Veladores | Dormihogar"
+                            "texto": "colchones pet",
+                            "link": "/productos/pet/?línea=colchones-pet",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/colchones.png",
+                            "image-alt": "Colchones pet | Kamas"
                         },
                         {
-                            "medida": "Baúles",
-                            "link": "/productos/complementos/baules/",
-                            "link-title": "Baúles | Dormihogar"
+                            "texto": "camas tapizadas",
+                            "link": "/productos/pet/?línea=camas-tapizadas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/camas.png",
+                            "image-alt": "Camas pet | Kamas"
                         },
                         {
-                            "medida": "Bases",
-                            "link": "/productos/complementos/bases/",
-                            "link-title": "Bases | Dormihogar"
-                        },
-                        {
-                            "medida": "Puffs",
-                            "link": "/productos/complementos/puffs/",
-                            "link-title": "Puffs | Dormihogar"
-                        },
-                        {
-                            "medida": "Almohadas",
-                            "link": "/productos/complementos/almohadas/",
-                            "link-title": "Almohadas | Dormihogar"
-                        },
-                        {
-                            "medida": "Sábanas y cobertores",
-                            "link": "/productos/complementos/sabanas-y-cobertores/",
-                            "link-title": "Sábanas y cobertores | Dormihogar"
-                        },
-                        {
-                            "medida": "Cama perro",
-                            "link": "/productos/complementos/cama-perro/",
-                            "link-title": "Cama perro | Dormihogar"
-                        },
-                        {
-                            "medida": "Ver todos",
-                            "link": "/productos/complementos/",
-                            "link-title": "Complementos | Dormihogar"
+                            "texto": "pet wood",
+                            "link": "/productos/pet/?línea=pet-wood",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/camas-2.png",
+                            "image-alt": "Camas pet | Kamas"
                         }
                     ]
+                },
+                {
+                    "confort-y-espacios":[
+                        {
+                            "texto": "confort pet",
+                            "link": "/productos/pet/?línea=confort-pet",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/casas.png",
+                            "image-alt": "Camas pet | Kamas"
+                        },
+                        {
+                            "texto": "muebles pet",
+                            "link": "/productos/pet/?línea=muebles-pet",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/muebles.png",
+                            "image-alt": "Muebles pet | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "link-suelto":[
+                        {
+                            "titulo": "Descansen cerca, cada uno en su espacio",
+                            "texto": "Descubre nuestras camas con espacios integradas para mascotas.",
+                            "link": "/productos/camas/?línea=camas-pet-integradas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/pet/juntos.png",
+                            "image-alt": "Camas compartidas con mascotas | Kamas"
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/pet-1.png",
+                    "alt": "Pet Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/pet-2.png",
+                    "alt": "Pet Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/pet/galeria.png",
+                    "alt": "Pet Kamas",
+                    "link": "/productos/pet/galeria/"
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "icono":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/complementos.svg",
+                    "alt": ""
+                }
+            ],
+            "categoría": "complementos",
+            "link": "/productos/complementos/",
+            "textos":[
+                "Contamos con una amplia gama de colchones en diversos tamaños, nivel de comodidad y modelos propios."
+            ],
+            "listas":[
+                {
+                    "Muebles complementarios":[
+                        {
+                            "texto": "veladores",
+                            "link": "/productos/complementos/?subcategoría=veladores",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/veladores.png",
+                            "image-alt": "Veladores | Kamas"
+                        },
+                        {
+                            "texto": "baúles",
+                            "link": "/productos/complementos/?subcategoría=baúles",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/baules.png",
+                            "image-alt": "Baúles | Kamas"
+                        },
+                        {
+                            "texto": "puff",
+                            "link": "/productos/complementos/?subcategoría=puffs",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/puff.png",
+                            "image-alt": "Puffs | Kamas"
+                        },
+                        {
+                            "texto": "banquetas y pie de cama",
+                            "link": "/productos/complementos/?subcategoría=banquetas-y-pie-de-cama",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/pie-de-cama.png",
+                            "image-alt": "Banquetas y pie de cama | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "ropa de cama":[
+                        {
+                            "texto": "sábanas y juegos de cama",
+                            "link": "/productos/complementos/?subcategoría=sábanas-y-juegos-de-cama",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/sabanas.png",
+                            "image-alt": "Sábanas y juegos de camas | Kamas"
+                        },
+                        {
+                            "texto": "edredones y plumones",
+                            "link": "/productos/complementos/?subcategoría=edredones-y-plumones",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/edredones.png",
+                            "image-alt": "Edredondes y plumones | Kamas"
+                        },
+                        {
+                            "texto": "cubrecamas y quilts",
+                            "link": "/productos/complementos/?subcategoría=cubrecamas-y-quilts",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/edredones.png",
+                            "image-alt": "Cubrecamas y quilts | Kamas"
+                        },
+                        {
+                            "texto": "mantas y frazadas",
+                            "link": "/productos/complementos/?subcategoría=mantas-y-frazadas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/mantas.png",
+                            "image-alt": "Mantas y frazadas | Kamas"
+                        },
+                        {
+                            "texto": "pieceras",
+                            "link": "/productos/complementos/?subcategoría=pieceras",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/pieceras.png",
+                            "image-alt": "Pieceras | Kamas"
+                        },
+                        {
+                            "texto": "fundas de plumón",
+                            "link": "/productos/complementos/?subcategoría=fundas-de-plumón",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/fundas-de-plumon.png",
+                            "image-alt": "Fundas de plumón | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "protección y confort":[
+                        {
+                            "texto": "protectores de colchón",
+                            "link": "/productos/complementos/?línea=protectores-de-colchón",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/protectores-de-colchon.png",
+                            "image-alt": "Protectotes de colchón | Kamas"
+                        },
+                        {
+                            "texto": "protectores de almohadas",
+                            "link": "/productos/complementos/?línea=protectores-de-almohadas",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/protectores-de-almohadas.png",
+                            "image-alt": "Protectores de almohadas | Kamas"
+                        },
+                        {
+                            "texto": "toppers y cubrecolchones",
+                            "link": "/productos/complementos/?línea=toppers-y-cubrecolchones",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/edredones.png",
+                            "image-alt": "Toppers y cubrecolchones | Kamas"
+                        },
+                        {
+                            "texto": "fundas y protectores especiales",
+                            "link": "/productos/complementos/?línea=fundas-y-protectores-especiales",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/protectores-especiales.png",
+                            "image-alt": "Fundas y protectores especiales | Kamas"
+                        }
+                    ]
+                },
+                {
+                    "accesorios y decoración":[
+                        {
+                            "texto": "cojines decorativos",
+                            "link": "/productos/complementos/?línea=cojines-decorativos",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/cojines.png",
+                            "image-alt": "Cojines decorativos | Kamas"
+                        },
+                        {
+                            "texto": "organizadores textiles",
+                            "link": "/productos/complementos/?línea=organizadores-textiles",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/organizadores.png",
+                            "image-alt": "Organizadores textiles | Kamas"
+                        },
+                        {
+                            "texto": "espejos y decoración",
+                            "link": "/productos/complementos/?línea=espejos-y-decoración",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/espejos.png",
+                            "image-alt": "Espejos y decoración | Kamas"
+                        },
+                        {
+                            "texto": "iluminación",
+                            "link": "/productos/complementos/?línea=iluminación",
+                            "image": "https://kamas.pe/assets/imagenes/componentes/header/subcategorias/complementos/lamparas.png",
+                            "image-alt": "Iluminación | Kamas"
+                        }
+                    ]
+                }
+            ],
+            "image-1":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/complementos-1.png",
+                    "alt": "Complementos Kamas"
+                }
+            ],
+            "image-2":[
+                {
+                    "src": "https://kamas.pe/assets/imagenes/componentes/header/banners/complementos-2.png",
+                    "alt": "Complementos Kamas"
+                }
+            ],
+            "galeria":[
+                {
+                    "image": "https://kamas.pe/assets/imagenes/productos/complementos/galeria.png",
+                    "alt": "Complementos Kamas",
+                    "link": "/productos/complementos/galeria/"
                 }
             ]
         }

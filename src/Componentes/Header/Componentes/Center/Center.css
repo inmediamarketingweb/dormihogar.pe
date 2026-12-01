@@ -605,6 +605,14 @@
     }
 
     .menu-button{
+        display: flex !important;
         order: 3;
+
+        /* margin-left: auto; */
+    }
+
+    .menu-container{
+        left: -100%;
+        top: 0;
     }
 }

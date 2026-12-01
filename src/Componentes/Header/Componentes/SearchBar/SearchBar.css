@@ -215,16 +215,13 @@
 @media screen and (max-width: 600px){
     .search-bar-container{
         width: auto;
-        aspect-ratio: 1/1;
+        /* aspect-ratio: 1/1; */
         margin-left: auto !important;
+        /* border: 0; */
     }
 
-    .search-bar-container .search-bar-input span{
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        height: 100%;
+    .search-bar-input{
+        border: 0;
     }
 
     .search-bar-input input{
@@ -236,6 +233,19 @@
         right: unset;
         top: unset;
         translate: 0 0;
+        margin-top: auto;
+        margin-bottom: auto;
+
+        width: auto;
+        height: 48px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        aspect-ratio: 1/1;
+
+        border: 1px solid var(--component);
+        border-radius: 25px;
     }
 
     .search-bar-categorias{

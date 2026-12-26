@@ -2,31 +2,66 @@
     "slider":[
         {
             "id": 1,
-            "href": "/productos/dormitorios/king/?marca=Paraiso&linea-dormitorio=americanos&resorte=pocket&linea-colchon=ortop%C3%A9dicos&modelo=Pocket+italiano",
-            "title": "DORMITORIOS CON COLCHONES PARAISO | Dormihogar",
-            "src": "/assets/imagenes/paginas/pagina-principal/slider/slider-1.jpg",
-            "alt": "Dormitorios paraiso | Dormihogar"
+            "href": "/",
+            "title": "Camas circulares | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/circular.jpg",
+            "alt": "Camas circulares | Dormihogar"
         },
         {
             "id": 2,
-            "href": "/envios/envios-a-provincia/",
-            "title": "Envíos a provincia | Dormihogar",
-            "src": "/assets/imagenes/paginas/pagina-principal/slider/slider-2.jpg",
-            "alt": "Envios a provincia | Dormihogar"
+            "href": "/",
+            "title": "Camas clásicas de madera | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/clasicos.jpg",
+            "alt": "Camas clásicas de madera | Dormihogar"
         },
         {
             "id": 3,
-            "href": "/servicio-al-cliente/medios-de-pago/",
-            "title": "Medios de pago | Dormihogar",
-            "src": "/assets/imagenes/paginas/pagina-principal/slider/slider-3.jpg",
-            "alt": "Medio de pago | Dormihogar"
+            "href": "/",
+            "title": "Colchones | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/colchones.jpg",
+            "alt": "Colchones | Dormihogar"
         },
         {
             "id": 4,
-            "href": "/productos/dormitorios/king/?marca=Kamas&linea-dormitorio=nube",
+            "href": "/",
+            "title": "Camas infantiles | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/infantiles.jpg",
+            "alt": "Camas infantiles | Dormihogar"
+        },
+        {
+            "id": 5,
+            "href": "/",
+            "title": "Envíos a Lima | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/lima.jpg",
+            "alt": "Envíos a Lima | Dormihogar"
+        },
+        {
+            "id": 6,
+            "href": "/",
             "title": "Dormitorios nube | Dormihogar",
-            "src": "/assets/imagenes/paginas/pagina-principal/slider/slider-5.jpg",
-            "alt": "Nuevos dormitorios nube | Dormihogar"
+            "src": "/assets/imagenes/componentes/slider/nube.jpg",
+            "alt": "Dormitorios nube | Dormihogar"
+        },
+        {
+            "id": 7,
+            "href": "/",
+            "title": "Dormitorio orion | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/orion.jpg",
+            "alt": "Dormitorio orion | Dormihogar"
+        },
+        {
+            "id": 8,
+            "href": "/",
+            "title": "Envíos a Provincia | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/provincia.jpg",
+            "alt": "Envíos a Provincia | Dormihogar"
+        },
+        {
+            "id": 9,
+            "href": "/",
+            "title": "Dormitorios | Dormihogar",
+            "src": "/assets/imagenes/componentes/slider/reserva.jpg",
+            "alt": "Dormitorios | Dormihogar"
         }
     ]
 }

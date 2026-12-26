@@ -160,12 +160,6 @@
     box-shadow: 0 3px 5px rgba(0 0 0 / 0.15);
 }
 
-.menu-li:nth-last-child(1) .menu-li-div .menu-link{
-    gap: 4px !important;
-    border-radius: 3px;
-    gap: 3px !important;
-}
-
 /* .menu-li:nth-last-child(1):hover .menu-li-div .menu-link{
     padding: 0 !important;
     padding-left: 28px;
@@ -256,6 +250,7 @@
     width: 100%;
     height: auto;
     min-height: 40px;
+    /* padding-left: 10px; */
     display: flex;
     align-items: center;
     justify-content: left;
@@ -408,6 +403,78 @@
 
 .submenu-container-sub-x-7 .submenu{
     grid-template-columns: repeat(6, 1fr);
+}
+
+/**/
+
+/* Botón que reemplaza al <a> cuando el item tiene modelos */
+.submenu-list-link-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: inherit;
+    color: inherit;
+    padding: 0;
+}
+
+.submenu-models-list {
+    width: calc(100% - 20px);
+    height: auto;
+    max-height: 200px;
+    overflow-y: auto;
+    list-style: none;
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    /* margin: 4px 0 8px 16px; */
+    /* padding: 0 0 0 12px; */
+    border-left: 2px solid crimson;
+}
+
+.submenu-models-list li{
+    width: 100%;
+    /* padding-right: 10px; */
+}
+
+.submenu-models-list li a{
+    width: 100%;
+}
+
+.submenu-models-link{
+    width: 100%;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    transition: var(--t-200ms-linear);
+    gap: 5px;
+    padding-left: 10px;
+}
+
+.submenu-models-link:hover{
+    background: rgba(0 0 0 / 0.1);
+}
+
+.submenu-models-link p{
+    color: var(--text);
+}
+
+.submenu-models-link .material-symbols-outlined{
+    font-size: 18px;
+}
+
+.submenu-list-item-has-models{
+    display: flex;
+    flex-direction: column;
+}
+
+.submenu-list-item-has-models.active > .submenu-list-link-button .material-symbols-outlined {
+    transform: rotate(0deg);
 }
 
 @media screen and (max-width: 600px){

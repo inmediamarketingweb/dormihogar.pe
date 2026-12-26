@@ -29,7 +29,7 @@
 }
 
 .slider{
-    width: 400%;
+    width: 900%;
     height: 100%;
     display: flex;
     transition: all 500ms ease-in-out;

@@ -205,9 +205,7 @@ function Center({
                                     
                                     return (
                                         <li key={category.id}>
-                                            <button 
-                                                title={category['categoría'] + ' | Dormihogar'} 
-                                                className={`menu-cat-link ${isActive ? 'active' : ''}`}
+                                            <button title={category['categoría'] + ' | Dormihogar'} className={`menu-cat-link ${isActive ? 'active' : ''}`}
                                                 onClick={() => toggleCategory(category.id)}
                                             >
                                                 <a href={category.link} className='d-flex-center-center gap-5'>

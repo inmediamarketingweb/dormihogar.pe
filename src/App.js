@@ -89,9 +89,9 @@ function App(){
                         <Route path="/productos/colchones/:sub1/:sub2/:sub3/" element={<PaginaProducto />} />
                         <Route path="/productos/colchones/:sub1?/:sub2?/:sub3?" element={<Colchones />} />
 
-                        <Route path="/productos/camas-box-tarimas/" element={<CamasBoxTarimas />} />
-                        <Route path="/productos/camas-box-tarimas/:sub1/:sub2/:sub3/:sub4/" element={<PaginaProducto />} />
-                        <Route path="/productos/camas-box-tarimas/:sub1?/:sub2?/:sub3?/:sub4?/" element={<CamasBoxTarimas />} />
+                        <Route path="/productos/camas/" element={<CamasBoxTarimas />} />
+                        <Route path="/productos/camas/:sub1/:sub2/:sub3/:sub4/" element={<PaginaProducto />} />
+                        <Route path="/productos/camas/:sub1?/:sub2?/:sub3?/:sub4?/" element={<CamasBoxTarimas />} />
 
                         <Route path="/productos/dormitorios/:sub1/:sub2/:sub3/:sub4/:sub5" element={<PaginaProducto />} />
                         <Route path="/productos/dormitorios/:sub1?/:sub2?/:sub3?/:sub4?" element={<Dormitorios />} />
@@ -149,7 +149,6 @@ function App(){
                         <Route path="/productos/complementos/almohadas/:tipo/:id" element={<PaginaProducto />} />
                         <Route path="/productos/complementos/sabanas-y-cobertores/:tipo/:id" element={<PaginaProducto />} />
                         <Route path="/productos/complementos/bases/:tamaño/:marca/:tipo/:id" element={<PaginaProducto />} />
-                        <Route path="/productos/complementos/cama-perro/:tamaño/:marca/:id" element={<PaginaProducto />} />
                         <Route path="/productos/complementos/puff/:estilo/:marca/:id" element={<PaginaProducto />} />
                         <Route path="/productos/complementos/veladores/:marca/:id" element={<PaginaProducto />} />
 

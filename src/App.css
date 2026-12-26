@@ -47,7 +47,7 @@
 
     --content-mx-width-header: 1600px;
     --container-mx-width: 2000px;
-    --content-mx-width: 1240px;
+    --content-mx-width: 1440px;
 
     --t-100ms-linear: all 100ms linear;
     --t-200ms-linear: all 200ms linear;
@@ -214,6 +214,10 @@ button{
 
 .color-color-1{
     color: var(--color-1) !important;
+}
+
+.color-crimson{
+    color: crimson !important;
 }
 
 .color-gray-4{

@@ -3,14 +3,12 @@ import { v4 as uuidv4 } from "uuid";
 
 import './Bottom.css';
 
-// import Spinner from '../../../Elementos/Spinner/Spinner';
-// import SearchBar from '../SearchBar/SearchBar';
-
 function Bottom(){
     const [categories, setCategories] = useState(null);
     const [error, setError] = useState(null);
     const [activeCategory, setActiveCategory] = useState(null);
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const [openModels, setOpenModels] = useState({});
 
     useEffect(() => {
         const fetchCategories = async () => {
@@ -53,26 +51,72 @@ function Bottom(){
     const hasSubmenu = (categoria) => { return Array.isArray(categoria.listas) && categoria.listas.length > 0; };
     const toArray = (val) => Array.isArray(val) ? val : (val ? [val] : []);
 
-    const renderLinkList = (items) => {
+    const toggleModels = (key) => {
+        setOpenModels(prev => {
+            const alreadyOpen = !!prev[key];
+            // Si quieres comportamiento acordeón exclusivo (solo uno abierto), 
+            // reemplaza la siguiente línea por: return alreadyOpen ? {} : { [key]: true };
+            return { ...prev, [key]: !alreadyOpen };
+        });
+    };
+
+    const renderLinkList = (items, parentKey = '') => {
         const list = toArray(items);
         if (list.length === 0) return null;
 
-        return (
+        return(
             <ul className='submenu-list'>
-                {list.map((item) => (
-                    <li key={uuidv4()}>
-                        <a href={item.link} title={item.texto} className='submenu-list-link'>
-                            {item.image ? (
-                                <img className='submenu-list-link-img' src={item.image} alt={item['image-alt'] || item.texto} />
-                            ) : null}
-                            <div className='position-relative'>
-                                <h4 className='text font-bold first-uppercase'>{item.texto}</h4>
-                                <span className="material-symbols-outlined">chevron_right</span>
-                                {item.estado && <span className='submenu-list-link-status'>{item.estado}</span>}
-                            </div>
-                        </a>
-                    </li>
-                ))}
+                {list.map((item, idx) => {
+                    const hasModels = Array.isArray(item.modelos) && item.modelos.length > 0;
+                    const modelKey = `${parentKey}-${idx}-${item.texto}`;
+                    const isOpen = !!openModels[modelKey];
+
+                    // Item SIN modelos → comportamiento original
+                    if (!hasModels) {
+                        return(
+                            <li key={uuidv4()}>
+                                <a href={item.link} title={item.texto} className='submenu-list-link'>
+                                    {item.image ? (
+                                        <img className='submenu-list-link-img' src={item.image} alt={item['image-alt'] || item.texto} />
+                                    ) : null}
+                                    <div className='position-relative'>
+                                        <h4 className='text font-bold first-uppercase'>{item.texto}</h4>
+                                        <span className="material-symbols-outlined">chevron_right</span>
+                                        {item.estado && <span className='submenu-list-link-status'>{item.estado}</span>}
+                                    </div>
+                                </a>
+                            </li>
+                        );
+                    }
+
+                    return(
+                        <li key={uuidv4()} className={`submenu-list-item-has-models ${isOpen ? 'active' : ''}`}>
+                            <button type='button' className='submenu-list-link submenu-list-link-button' onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleModels(modelKey); }} aria-expanded={isOpen} >
+                                {item.image ? (
+                                    <img className='submenu-list-link-img' src={item.image} alt={item['image-alt'] || item.texto} />
+                                ) : null}
+                                <div className='position-relative'>
+                                    <h4 className='text font-bold first-uppercase'>{item.texto}</h4>
+                                    <span className="material-symbols-outlined">{isOpen ? 'expand_less' : 'expand_more'}</span>
+                                    {item.estado && <span className='submenu-list-link-status'>{item.estado}</span>}
+                                </div>
+                            </button>
+
+                            {isOpen && (
+                                <ul className='submenu-models-list'>
+                                    {item.modelos.map((modelo) => (
+                                        <li key={uuidv4()}>
+                                            <a href={modelo.link || item.link} title={modelo.title || modelo.modelo} className='submenu-models-link' onClick={(e) => e.stopPropagation()}>
+                                                <span className="material-symbols-outlined color-crimson">subdirectory_arrow_right</span>
+                                                <p className='first-uppercase'>{modelo.modelo}</p>
+                                            </a>
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
+                        </li>
+                    );
+                })}
             </ul>
         );
     };
@@ -102,7 +146,7 @@ function Bottom(){
             const title = key.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
 
             if (key === 'link-suelto') {
-                return (
+                return(
                     <div key={uuidv4()} className='submenu-lista-group submenu-lista-group-link-suelto'>
                         {toArray(value).map((item) => (
                             <div key={uuidv4()}>{renderLinkSuelto(item)}</div>
@@ -111,10 +155,10 @@ function Bottom(){
                 );
             }
 
-            return (
+            return(
                 <div key={uuidv4()} className='submenu-lista-group'>
                     <h4 className='color-color-1 uppercase font-bold'>{title}</h4>
-                    {renderLinkList(value)}
+                    {renderLinkList(value, key)}
                 </div>
             );
         });
@@ -174,7 +218,7 @@ function Bottom(){
                                                 {toArray(categoria.listas).map((listaObj, listaIndex) => {
                                                     const isLinkSuelto = listaObj && typeof listaObj === 'object' && Object.prototype.hasOwnProperty.call(listaObj, 'link-suelto');
 
-                                                    return (
+                                                    return(
                                                         <div key={uuidv4()} className={`submenu-lista-group submenu-lista-group-${listaIndex + 2} ${isLinkSuelto ? 'submenu-lista-group-link-suelto' : ''}`}>
                                                             {renderListaGroup(listaObj)}
                                                         </div>
